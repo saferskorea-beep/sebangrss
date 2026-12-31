@@ -5,31 +5,31 @@
     <link>https://example.com</link>
     <description>SH/LM/OM RSS</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:10:08 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:10:08 +0900</lastBuildDate>
     
     <item>
       <title>SH</title>
       <link>test 1</link>
       <description><![CDATA[https://example.com/post1]]></description>
       <category>본문요약</category>
-      <pubDate>Fri, 01 Jan 2027 07:10:08 +0900</pubDate>
-      <guid isPermaLink="false">test 1#8e1cc3f1-744e-49c8-9b13-263b65494a53</guid>
+      <pubDate>Fri, 01 Jan 2027 08:10:08 +0900</pubDate>
+      <guid isPermaLink="false">test 1#011d4c89-a236-4fa0-aefe-ee8e1674a7fe</guid>
     </item>
     <item>
       <title>LM</title>
       <link>test 2</link>
       <description><![CDATA[https://example.com/post2]]></description>
       <category>본문요약</category>
-      <pubDate>Fri, 01 Jan 2027 07:10:08 +0900</pubDate>
-      <guid isPermaLink="false">test 2#17734b1f-0234-4a6a-a232-697639a0a483</guid>
+      <pubDate>Fri, 01 Jan 2027 08:10:08 +0900</pubDate>
+      <guid isPermaLink="false">test 2#886c94ed-7c32-4b51-a62f-a3fe7af1a149</guid>
     </item>
     <item>
       <title>OM</title>
       <link>test 3</link>
       <description><![CDATA[https://example.com/post3]]></description>
       <category>본문요약</category>
-      <pubDate>Fri, 01 Jan 2027 07:10:08 +0900</pubDate>
-      <guid isPermaLink="false">test 3#e273faad-d17f-44a9-afb5-f985c7dc0536</guid>
+      <pubDate>Fri, 01 Jan 2027 08:10:08 +0900</pubDate>
+      <guid isPermaLink="false">test 3#37971ad6-b095-4d6e-aaac-c981c6d1a671</guid>
     </item>
   </channel>
 </rss>
